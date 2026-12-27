@@ -1,0 +1,6 @@
+{
+  "name": "Kaimook — ร้านชานมไข่มุกคราฟต์",
+  "description": "เว็บไซต์ร้านชานมไข่มุก พร้อมเมนูเครื่องดื่มหลากหลาย ตะกร้าสินค้า ระบบชำระเงินออนไลน์ PromptPay QR Code และระบบหลังบ้านจัดการร้านครบวงจร",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
